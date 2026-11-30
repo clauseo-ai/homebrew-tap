@@ -1,6 +1,6 @@
 # Homebrew formula for the stetdoc command-line tool. This is a template, not a formula you can install as it stands.
 #
-# The release job in .github/workflows/release.yml fills the 0.9.5 and @SHA256_*@ placeholders from the release's
+# The release job in .github/workflows/release.yml fills the 0.9.6 and @SHA256_*@ placeholders from the release's
 # `.sha256` files (see packaging/scripts/fill-formula.mjs) and attaches the result to the draft release as stetdoc.rb.
 # To publish it, a maintainer copies that file into a tap repository, as Formula/stetdoc.rb in a repository named
 # homebrew-tap. Nothing here pushes to a tap. See https://docs.brew.sh/Taps and https://docs.brew.sh/Formula-Cookbook.
@@ -10,28 +10,28 @@
 class Stetdoc < Formula
   desc "Turn a .docx into an agent-editable working copy and back, with real Word tracked changes"
   homepage "https://github.com/clauseo-ai/stetdoc"
-  version "0.9.5"
+  version "0.9.6"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/clauseo-ai/stetdoc/releases/download/v0.9.5/stetdoc-aarch64-apple-darwin.tar.gz"
-      sha256 "f6123c0448712682c67484abc726e4ff4450ae04252e78e065b6c2eb05ce8804"
+      url "https://github.com/clauseo-ai/stetdoc/releases/download/v0.9.6/stetdoc-aarch64-apple-darwin.tar.gz"
+      sha256 "85e4ca82baacc78f7b0b3cc0e4e441304868e0b1b1713474411cb31eb53b815e"
     end
     on_intel do
-      url "https://github.com/clauseo-ai/stetdoc/releases/download/v0.9.5/stetdoc-x86_64-apple-darwin.tar.gz"
-      sha256 "b659c9c5ec8f1f56eceab1aeac7372cf9c30b1ed04d8a7180675c982e4b1bc0d"
+      url "https://github.com/clauseo-ai/stetdoc/releases/download/v0.9.6/stetdoc-x86_64-apple-darwin.tar.gz"
+      sha256 "db2311ab7b673c76c3ff361a819dfdff07ce64291978cb474b1a7bd739687912"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/clauseo-ai/stetdoc/releases/download/v0.9.5/stetdoc-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "786bc6581607fa76b724ef7904664b3234fb4b3a13f0dfa08d1dfd1964ad9b07"
+      url "https://github.com/clauseo-ai/stetdoc/releases/download/v0.9.6/stetdoc-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "720068584c44140cb7f36ee6f9e95a3ca4688e564be9073a419f97753251a32e"
     end
     on_intel do
-      url "https://github.com/clauseo-ai/stetdoc/releases/download/v0.9.5/stetdoc-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "584630f47941bebb5de58ef32c6c196aa04ae12ce127794fd45d2fa18b36dbf4"
+      url "https://github.com/clauseo-ai/stetdoc/releases/download/v0.9.6/stetdoc-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "129bd2b74a87eb45f8718618d084dc9b295ed1b2d604de81cc9780651b6acec0"
     end
   end
 
